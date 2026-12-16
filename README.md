@@ -111,7 +111,7 @@ There are three loops. Code and spec are checked against each other. Findings fl
   State: Early (specs and structure in place).
 
 - [Project-Guidelines-MCP](https://github.com/JSdotNet/Project-Guidelines-MCP)  
-  .NET MCP servers that serve architecture, coding, and design guidelines to AI assistants, plus a publish-results server.  
+  .NET MCP servers that serve architecture, coding, and design guidelines to AI assistants.  
   State: Maintained.
 
 - [Lets-BBQ](https://github.com/JSdotNet/Lets-BBQ)  
